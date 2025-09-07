@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio - Allison Ortiz</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="nav-logo">Mi Portafolio</a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li class="nav-item"><a href="#acerca-de-mi" class="nav-link">Acerca de mí</a></li>
+                <li class="nav-item"><a href="#habilidades" class="nav-link">Habilidades</a></li>
+                <li class="nav-item"><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                <li class="nav-item"><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>¡Hola! Soy Allison Ortiz</h1>
+                <p>Desarrolladora Web Frontend apasionada por crear experiencias digitales increíbles</p>
+                <a href="#contacto" class="btn">¡Contáctame!</a>
+            </div>
+        </section>
+
+        <section id="acerca-de-mi" class="about">
+            <h2>Acerca de Mí</h2>
+            <div class="about-content">
+                <div class="about-image">
+                  <img src="img/foto-de-perfil.jpg" alt="Imagen de perfil"> 
+                </div>
+                <div class="about-text">
+                    <p>Soy una joven de 18 años apasionada por el desarrollo de software y la innovación. Me motiva la idea de crear soluciones que transformen la manera en la que las personas interactúan con la tecnología y con su entorno. Considero que la clave para crecer está en reinventarse constantemente, aprender de cada experiencia y nunca conformarse con lo ya logrado. Mi visión es combinar la creatividad con las herramientas digitales para aportar valor, resolver problemas y seguir evolucionando en este mundo en el que la tecnología cambia cada día.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades" class="skills">
+          <h2>Mis Habilidades</h2> 
+          <div class="skills-grid">
+             <div class="skill-card">
+               <h3>HTML5</h3>
+               <div class="progress-bar">
+               <div class="progress" style="width: 90%;" data-progress="90"><span>90%</span></div>
+              </div>
+          </div>
+           <div class="skill-card">
+             <h3>CSS3</h3>
+              <div class="progress-bar">
+                 <div class="progress" style="width: 85%;" data-progress="85"><span>85%</span></div>
+           </div>
+          </div>
+           <div class="skill-card">
+             <h3>JavaScript</h3>
+              <div class="progress-bar">
+                 <div class="progress" style="width: 80%;" data-progress="80"><span>80%</span></div> 
+              </div> 
+           </div>
+             <div class="skill-card">
+               <h3>Responsive Design</h3>
+                <div class="progress-bar">
+                   <div class="progress" style="width: 95%;" data-progress="95"><span>95%</span></div>
+               </div>
+            </div>              
+        </section>
+
+        <section id="proyectos" class="projects">
+            <h2>Mis Proyectos</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="img/proyecto1.png" alt="Proyecto 1">
+                    <h3>Proyecto 1</h3>
+                    <p>Tic Tac Toe</p>
+                    <div class="project-links">
+                        <a href="https://github.com/alis0797/TicTacToe.git" target="_blank" class="btn-small">Ver proyecto</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="img/proyecto2.png" alt="Proyecto 2">
+                    <h3>Proyecto 2</h3>
+                    <p>Generador de frases motivacionales </p>
+                    <div class="project-links">
+                        <a href="https://github.com/alis0797/Generador-de-frases.git" target="_blank" class="btn-small">ver proyecto</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="img/proyecto3.png" alt="Proyecto 3">
+                    <h3>Proyecto 3</h3>
+                    <p>Carta de presentación </p>
+                    <div class="project-links">
+                        <a href="https://github.com/alis0797/Carta-de-presentacion.git" target="_blank" class="btn-small">Ver proyecto</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<section id="contacto" class="contact">
+  <h2>Contacto</h2>
+  <p>¿Interesado en trabajar juntos o simplemente quieres saludar? ¡Llena el formulario!</p>
+  <div class="contact-container">
+    
+    <!-- Columna izquierda: Formulario -->
+    <form id="contactForm" class="contact-form">
+      <div class="form-group">
+        <label for="name">Nombre:</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="form-group">
+        <label for="subject">Asunto:</label>
+        <input type="text" id="subject" name="subject" required>
+      </div>
+      <div class="form-group">
+        <label for="message">Mensaje:</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+      </div>
+      <button type="submit" class="btn">Enviar Mensaje</button>
+    </form>
+
+    <!-- Columna derecha: Datos de contacto -->
+    <div class="contact-info">
+      <h3>Mis Datos</h3>
+      <div class="info-card">
+        <i class="fas fa-envelope"></i>
+        <div>
+          <h4>Email</h4>
+          <p>alisoo.0797@gmail.com</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <i class="fas fa-phone"></i>
+        <div>
+          <h4>Teléfono</h4>
+          <p>+593 99 929 3809</p>
+        </div>
+      </div>
+      <div class="info-card">
+        <i class="fas fa-map-marker-alt"></i>
+        <div>
+          <h4>Ubicación</h4>
+          <p>Guayaquil, Ecuador</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Allison Ortiz. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="https://github.com/alis0797" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
